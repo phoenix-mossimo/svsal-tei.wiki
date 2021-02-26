@@ -15,10 +15,18 @@ PROBLEME:
  
 2. Die Einschränkung der marginal notes nur auf die, die jeweils auf einer _gedruckten_ Seite sind, findet nicht statt. Die Seiten werden "on-the fly" generiert, daher wissen wir im Voraus nicht welche marginal notes zu welcher Seite gehören. _Work-around (?):_ das zweistufige Verfahren - im ersten Schritt wird ein FO-file mit leehrem `<region-end>` bzw. leehren zweiten Spalte erstellt. Im zweiten Schritt wird aus diesem File die Information über marginal notes genommen (eine gedruckte Seite entspricht einer `<fo:page-sequence>`) und damit `<region-end>`/ zweite Spalte gefüllt.
 
+3. Die Lösung durch fo:float mit Anpassung der Noten zum Text wird nicht durch Apache FOP sondern nur durch kommerzielle (zB. RenderX XERP) unterstützt. 
+
 TO DO: 
 1. Anchoring der marginal notes (über `<fo:basic-link>`?).
 2. Zwei-Spalten Lösung untersuchen.
-2. Ausgabe als FO. Zweistufiges Verfahren untersuchen. 
+3. Ausgabe als FO. Zweistufiges Verfahren untersuchen. 
+
+DONE: 
+2. Zwei-Spalten Lösung :erste Versuche. Die Verteilung war erfolgreich.
+
+PROBLEM: Der Text und die Noten doppeln sich. Der Prozessor erkennt zwei ID und gibt einen xslt File aus. Die Kombination von Templates überprüfen. 
+
 
 ## 2 Export von Werk-Teilen 
 
@@ -33,10 +41,11 @@ PROBLEME:
 #### Option 2: Export aus vorgefertigten XML Text-Fragementen, die auf der Webseite generiert werden: 
 
 DONE:
-- Klappt miz angepassten XSL-FO von Cindy.
+- Klappt mit angepassten XSL-FO von Cindy.
 
 PROBLEME: 
 
 - Überschriften sind in XML-Schnipsel abwesend und werden nicht ausgegeben falls `<head>`nicht innerhalb von `<p>` oder `<list>` ist.
+
 
 [^1]: "The <fo:flow> element determines where the running text shall be inserted. Each <fo:page-sequence> element may only contain one <fo:flow> element. This element has to be put after all <fo:static-content> elements within <fo:page-sequence>." [data2type Manual](https://www.data2type.de/en/xml-xslt-xslfo/xsl-fo/xsl-fo-introduction/page-layout/)
