@@ -15,7 +15,8 @@ PROBLEME:
 2. Einschränkung der marginal notes nur auf die, die jeweils auf einer Seite sind, ist schwierig. Das Konzept der "gedruckten Seite" existiert in Salamanca-XML nicht (diplomatische Seiten werden mit `<pb>` markiert), die Seiten werden "on-the fly" generiert.
 
 TO DO: 
-1. Anchoring der marginal notes.
+1. Anchoring der marginal notes (über `<fo:basic-link>`?).
+2. Ausgabe als FO. 
 
 ## 2 Export von Werk-Teilen 
 
