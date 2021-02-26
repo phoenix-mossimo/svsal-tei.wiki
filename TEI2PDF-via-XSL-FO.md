@@ -13,7 +13,7 @@ DONE:
 PROBLEME: 
 1. `<fo:page-sequence>` erlaubt nur ein `<fo:flow>`-Element, welches bereits von `flow-name="xsl-region-body"` besetzt ist [^1]. D.h. `"xsl-region-end"` muss `<fo:static-content>`benutzen, und in dem Fall werden die Inhalte NICHT auf die nächste Seite übertragen, sondern einfach abgebrochen. _Work-around (?):_ alternativ kann nur `flow-name="xsl-region-body"` benutzt werden, aber mit zwei Spalten: eine für den Text, eine für die marginal notes.
  
-2. Die Einschränkung der marginal notes nur auf die, die jeweils auf einer _gedruckten_ Seite sind, findet nicht statt. Die Seiten werden "on-the fly" generiert, daher wissen wir im Voraus nicht welche marginal notes zu welcher Seite gehören. _Work-around (?):_ eine Möglichkeit wäre das zweistufige Verfahren - im ersten Schritt wird ein FO.file mit leehrem <region-end> erstellt. Im zweiten Schritt wird aus diesem File die Information über marginal notes herausgelesen ( eine gedruckte Seite  entspricht einer `<fo:page-sequence>`) und damit `<region-end>` gefült.
+2. Die Einschränkung der marginal notes nur auf die, die jeweils auf einer _gedruckten_ Seite sind, findet nicht statt. Die Seiten werden "on-the fly" generiert, daher wissen wir im Voraus nicht welche marginal notes zu welcher Seite gehören. _Work-around (?):_ das zweistufige Verfahren - im ersten Schritt wird ein FO.file mit leehrem <region-end> erstellt. Im zweiten Schritt wird aus diesem File die Information über marginal notes herausgelesen ( eine gedruckte Seite  entspricht einer `<fo:page-sequence>`) und damit `<region-end>` gefült.
 
 TO DO: 
 1. Anchoring der marginal notes (über `<fo:basic-link>`?).
