@@ -18,7 +18,7 @@ PROBLEME:
 TO DO: 
 1. Anchoring der marginal notes (über `<fo:basic-link>`?).
 2. Zwei Spalten Lösung.
-2. Ausgabe als FO. Zwei-Stufiges Verfahren. 
+2. Ausgabe als FO. Zweistufiges Verfahren. 
 
 ## 2 Export von Werk-Teilen 
 
