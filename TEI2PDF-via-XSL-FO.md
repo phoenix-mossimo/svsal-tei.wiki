@@ -24,10 +24,16 @@ TO DO:
 
 #### Option 1: Export von diplomatischen Seiten (wie im Original-Manuscript), markiert im gesamt-XML durch `<pb>`.  
 
+DONE:
+- 
+
 PROBLEME: 
 - `<pb>`-Elemente sind auf verschiedenen Ebene positioniert: mal innerhalb von `<head>` (z.B. `<pb facs="facs:W0015-0001" n="[2]" xml:id="W0015-00-0001-pb-03e9"/>`), mal in `<item>` (z.B. `<pb facs="facs:W0015-0012" n="[13]" xml:id="W0015-00-0012-pb-03f4"/>`), mal in `<p>`. 
 
 #### Option 2: Export aus vorgefertigten XML Text-Fragementen, die auf der Webseite generiert werden: 
+
+DONE:
+- Klappt miz angepassten XSL-FO von Cindy.
 
 PROBLEME: 
 
