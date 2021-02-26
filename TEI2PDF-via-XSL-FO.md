@@ -11,7 +11,7 @@ DONE:
 - Ausprobiert mit `<fo:static-content flow-name="xsl-region-end">`, der im XSL-FO für den rechten Rand verantwortlich ist. 
 
 PROBLEME: 
-1. `<fo:page-sequence>` erlaubt nur ein `<fo:flow>`-Element, welches bereits von `flow-name="xsl-region-body"` besetzt ist [^1]. Wenn wir `<fo:static-content>`benutzen, wird der Inhalt NICHT auf die nächste Seite übertragen, sondern einfach abgebrochen. _Work-around (?):_ Zwei Spalten erstellen: eine for den Text, eine für die marginal notes. 
+1. `<fo:page-sequence>` erlaubt nur ein `<fo:flow>`-Element, welches bereits von `flow-name="xsl-region-body"` besetzt ist [^1]. D.h. `"xsl-region-end"` muss `<fo:static-content>`benutzen, und in dem Fall werden die Inhalte NICHT auf die nächste Seite übertragen, sondern einfach abgebrochen. _Work-around (?):_ Zwei Spalten erstellen: eine for den Text, eine für die marginal notes. 
 2. Die Einschränkung der marginal notes nur auf die, die jeweils auf einer _gedruckten_ Seite sind, findet nicht statt. Das Konzept der _gedruckten Seite_ gibt es in Salamanca-XML nicht (diplomatische Seiten werden mit `<pb>` markiert), die Seiten werden "on-the fly" generiert. _Work-around (?):_ eine Möglichkeit wäre das zweistufige Verfahren - im ersten Schritt wird ein FO.file mit leehrem <region-end> erstellt. Im zweiten Schritt wird aus diesem File die Information über marginal notes herausgelesen ( eine gedruckte Seite  entspricht einer `<fo:page-sequence>`) und damit `<region-end>` gefült.
 
 TO DO: 
