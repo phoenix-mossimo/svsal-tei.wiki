@@ -8,7 +8,7 @@ AUFGABE:
 >  Note: `<note anchored="true"><p>¶ Cap. fi. de constitutionibus.</p></note>`
 
 DONE: 
-- Dafür kann `<fo:static-content flow-name="xsl-region-end">` benutzt werden, der im XSL-FO für den rechten Rand verantwortlich ist. 
+- Ausprobiert mit `<fo:static-content flow-name="xsl-region-end">`, der im XSL-FO für den rechten Rand verantwortlich ist. 
 
 PROBLEME: 
 1. `<fo:page-sequence>` erlaubt nur ein `<fo:flow>`-Element, welches bereits von `flow-name="xsl-region-body"` besetzt ist [^1]. Wenn wir `<fo:static-content>`benutzen, wird der Inhalt NICHT auf die nächste Seite übertragen, sondern einfach abgebrochen. _Work-around (?):_ Zwei Spalten erstellen: eine for den Text, eine für die marginal notes. 
