@@ -12,7 +12,7 @@ DONE:
 
 PROBLEME: 
 1. `<fo:page-sequence>` erlaubt nur ein `<fo:flow>`-Element, welches bereits von `flow-name="xsl-region-body"` besetzt ist [^1]. Wenn wir `<fo:static-content>`benutzen, wird der Inhalt NICHT auf die nächste Seite übertragen, sondern einfach abgebrochen. 
-2. Einschränkung der marginal notes nur auf die, die jeweils auf einer _gedruckten_ Seite sind. Das Konzept der _gedruckten Seite_ gibt es in Salamanca-XML nicht (diplomatische Seiten werden mit `<pb>` markiert), die Seiten werden "on-the fly" generiert.
+2. Die Einschränkung der marginal notes nur auf die, die jeweils auf einer _gedruckten_ Seite sind, findet nicht statt. Das Konzept der _gedruckten Seite_ gibt es in Salamanca-XML nicht (diplomatische Seiten werden mit `<pb>` markiert), die Seiten werden "on-the fly" generiert. Eine Möglichkeit wäre das zweistufige Verfahren - im ersten Schritt wird ein FO.file mit leehrem <region-end> erstellt. Im zweiten Schritt wird aus diesem File die Information über marginal notes herausgelesen ( eine gedruckte Seite  entspricht einer `<fo:page-sequence>`) und damit `<region-end>` gefült.
 
 TO DO: 
 1. Anchoring der marginal notes (über `<fo:basic-link>`?).
