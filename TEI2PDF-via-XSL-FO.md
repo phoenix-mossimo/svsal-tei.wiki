@@ -15,7 +15,7 @@ PROBLEME:
  
 2. Die Einschränkung der marginal notes nur auf die, die jeweils auf einer _gedruckten_ Seite sind, findet nicht statt. Die Seiten werden "on-the fly" generiert, daher wissen wir im Voraus nicht welche marginal notes zu welcher Seite gehören. _Work-around (?):_ das zweistufige Verfahren - im ersten Schritt wird ein FO-file mit leehrem `<region-end>` bzw. leehren zweiten Spalte erstellt. Im zweiten Schritt wird aus diesem File die Information über marginal notes genommen (eine gedruckte Seite entspricht einer `<fo:page-sequence>`) und damit `<region-end>`/ zweite Spalte gefüllt.
 
-3. Die Lösung durch fo:float mit Anpassung der Noten zum Text wird nicht durch Apache FOP sondern nur durch kommerzielle (zB. RenderX XERP) unterstützt. 
+3. Eine andere Lösung wäre das`<fo:float>`-Konzept mit Anpassung der marginal notes an Text. Es wird von kommerziellen FO Prozessoren (zB. RenderX XERP) unterstützt, nicht aber von standard Apache FOP. 
 
 TO DO: 
 1. Anchoring der marginal notes (über `<fo:basic-link>`?).
