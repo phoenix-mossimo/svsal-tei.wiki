@@ -25,7 +25,7 @@ TO DO:
 DONE: 
 2. Zwei-Spalten Lösung :erste Versuche. Die Verteilung war erfolgreich.
 
-PROBLEM: Der Text und die Noten doppeln sich. Der Prozessor erkennt zwei ID und gibt einen xslt File aus. Die Kombination von Templates überprüfen. 
+PROBLEM: Der Text und die Noten sind doppelt. Der Prozessor erkennt zwei ID und gibt einen xslt File aus. Die Kombination von Templates überprüfen. 
 
 
 ## 2 Export von Werk-Teilen 
