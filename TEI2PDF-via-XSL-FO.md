@@ -1,6 +1,6 @@
 ## 1. Export des Gesamtwerks als PDF
 
-- Klappt mit XSL-FO von Cindy (Ausprobiert mit W0015, W0004 in jeweils lokal installieren Oxygen V21 Instanzen) 
+- Klappt mit XSL-FO von Cindy (Ausprobiert mit W0015, W0004 mit jeweils lokal installieren Oxygen V21) 
 
 AUFGABE: 
 - Integration von "marginal notes": 
