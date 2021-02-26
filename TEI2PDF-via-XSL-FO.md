@@ -25,13 +25,12 @@ TO DO:
 #### Option 1: Export von diplomatischen Seiten (wie im Original-Manuscript), markiert im gesamt-XML durch `<pb>`.  
 
 PROBLEME: 
-- `<pb>`-Elemente sind auf verschiedenen Ebene positioniert: mal innerhalb von `<head>` (z.B. `<pb facs="facs:W0015-0001" n="[2]" xml:id="W0015-00-0001-pb-03e9"/>`), mal in `<item>` (z.B. `<pb facs="facs:W0015-0012" n="[13]" xml:id="W0015-00-0012-pb-03f4"/>`), mal in `<p>`. Das verhindert das einfache Text-Export.   
+- `<pb>`-Elemente sind auf verschiedenen Ebene positioniert: mal innerhalb von `<head>` (z.B. `<pb facs="facs:W0015-0001" n="[2]" xml:id="W0015-00-0001-pb-03e9"/>`), mal in `<item>` (z.B. `<pb facs="facs:W0015-0012" n="[13]" xml:id="W0015-00-0012-pb-03f4"/>`), mal in `<p>`. 
 
 #### Option 2: Export aus vorgefertigten XML Text-Fragementen, die auf der Webseite generiert werden: 
 
 PROBLEME: 
 
 - Überschriften sind in XML-Schnipsel abwesend und werden nicht ausgegeben falls `<head>`nicht innerhalb von `<p>` oder `<list>` ist.
-
 
 [^1]: "The <fo:flow> element determines where the running text shall be inserted. Each <fo:page-sequence> element may only contain one <fo:flow> element. This element has to be put after all <fo:static-content> elements within <fo:page-sequence>." [data2type Manual](https://www.data2type.de/en/xml-xslt-xslfo/xsl-fo/xsl-fo-introduction/page-layout/)
